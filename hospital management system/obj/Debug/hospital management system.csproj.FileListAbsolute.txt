@@ -1,0 +1,14 @@
+C:\Users\prajwol\Desktop\Project for dbs\Object oriented\hospital management system\obj\Debug\hospital management system.csproj.AssemblyReference.cache
+C:\Users\prajwol\Desktop\Project for dbs\Object oriented\hospital management system\obj\Debug\hospital_management_system.FormMain.resources
+C:\Users\prajwol\Desktop\Project for dbs\Object oriented\hospital management system\obj\Debug\hospital_management_system.Properties.Resources.resources
+C:\Users\prajwol\Desktop\Project for dbs\Object oriented\hospital management system\obj\Debug\hospital management system.csproj.GenerateResource.cache
+C:\Users\prajwol\Desktop\Project for dbs\Object oriented\hospital management system\obj\Debug\hospital management system.csproj.CoreCompileInputs.cache
+C:\Users\prajwol\Desktop\Project for dbs\Object oriented\hospital management system\bin\Debug\hospital management system.exe.config
+C:\Users\prajwol\Desktop\Project for dbs\Object oriented\hospital management system\bin\Debug\hospital management system.exe
+C:\Users\prajwol\Desktop\Project for dbs\Object oriented\hospital management system\bin\Debug\hospital management system.pdb
+C:\Users\prajwol\Desktop\Project for dbs\Object oriented\hospital management system\obj\Debug\hospital management system.exe
+C:\Users\prajwol\Desktop\Project for dbs\Object oriented\hospital management system\obj\Debug\hospital management system.pdb
+C:\Users\prajwol\Desktop\Project for dbs\Object oriented\hospital management system\obj\Debug\hospital management system.exe.config
+C:\Users\prajwol\Desktop\Project for dbs\Object oriented\hospital management system\obj\Debug\HospitalManagement.AddDoctorForm.resources
+C:\Users\prajwol\Desktop\Project for dbs\Object oriented\hospital management system\obj\Debug\HospitalManagement.AddNurseForm.resources
+C:\Users\prajwol\Desktop\Project for dbs\Object oriented\hospital management system\obj\Debug\HospitalManagement.AddPatientForm.resources
